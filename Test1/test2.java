@@ -78,7 +78,7 @@ public class test2{
         records = null;
 
     }
-    public static void hello(){
-        System.out.println("hello riya tyagi");
+    public static void print(){
+        System.out.println("hello");
     }
 }
