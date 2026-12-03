@@ -76,5 +76,9 @@ public class test2{
         balance = 0;
         count = 0;
         records = null;
+
+    }
+    public static void hello(){
+        System.out.println("hello riya tyagi");
     }
 }
